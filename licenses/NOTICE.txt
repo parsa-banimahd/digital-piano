@@ -1,0 +1,10 @@
+Digital Piano uses FluidSynth 2.6.3 (LGPL-2.1-or-later), SDL 3 (zlib license),
+libsndfile (LGPL-2.1-or-later), Node.js 24.14.1, SpessaSynth Core (Apache-2.0),
+fflate (MIT), and stb-vorbis. Their licenses are included in this folder.
+
+FluidSynth source and release binaries: https://github.com/FluidSynth/fluidsynth
+SDL source: https://github.com/libsdl-org/SDL
+libsndfile source: https://github.com/libsndfile/libsndfile
+Node.js source: https://github.com/nodejs/node
+SpessaSynth Core source: https://github.com/spessasus/spessasynth_core
+The Windows piano sound bank is read from the user's Windows installation.
